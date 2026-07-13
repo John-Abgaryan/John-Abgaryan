@@ -2,7 +2,7 @@
 
 📍 **Thessaloniki, Greece**
 
-I am a 19-year-old graduate of **IEK DELTA 360**, currently gaining professional experience through an internship at **ArtAbout.gr**. I am based in Thessaloniki and passionate about building creative digital experiences.
+I am a 20-year-old graduate of **IEK DELTA 360**, I am based in Thessaloniki and passionate about building creative digital experiences.
 
 ---
 
